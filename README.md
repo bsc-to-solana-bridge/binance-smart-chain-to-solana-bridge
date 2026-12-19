@@ -14,7 +14,7 @@ This BSC to Solana bridge moves tokens from a Binance Smart Chain to Solana netw
 5. **Approve the BEP-20 token and confirm.** Rezentix quotes the minimum received next to the BEP-20 approval.
 6. **Wait for the Solana confirmation and open Phantom.** The SPL balance shows after roughly 4 minutes, with the hash on screen.
 
-
+<img src="https://github.com/robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana/raw/main/bsc-to-solana-bridge-tx-preview.jpg" width="640" alt="BSC to Solana bridge screen with destination network, address field and gas top-up option">
 
 ## Which address receives funds on a BNB Chain to Solana bridge?
 
@@ -54,8 +54,6 @@ I was moving $3,600 in one go and wanted a clean record of it, so I opened MetaM
 
 Rezentix suits a full-balance move that still needs a record, because the minimum received line and the hash sit on one screen until Solana confirms. Send USDT from BSC to Solana with a little BNB left behind, then copy the signature, with the token format explained on [Solana Docs](https://solana.com/docs).
 
-Before running another transfer, it helps to read one more walkthrough: [INTERNAL LINK: Target Keyword -> Paste Next Article URL Here]
-
 ## Your Questions, Answered
 
 ### Where do I check the USDT contract on Solana?
@@ -71,5 +69,3 @@ Rezentix takes the BSC gas from MetaMask, and about $1 of BNB covers the approva
 Rezentix shows the same quote screen for a $20 test and a larger run, so you're watching the same numbers. Bridge USDT from BSC to Solana in a small test first, then check the minimum received and the arriving mint. The large amount can follow once the small one lands.
 
 This route fits a wallet that already holds BNB on BSC and SOL in Phantom, since both coins are needed before anything moves. Rezentix keeps the two ends visible, so you're never guessing which wallet signs.
-
-Written by [AUTHOR NAME], author of transfer guides written wallet to wallet
