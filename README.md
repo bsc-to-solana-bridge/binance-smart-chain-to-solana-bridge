@@ -14,7 +14,7 @@ This BSC to Solana bridge moves tokens from a Binance Smart Chain to Solana netw
 5. **Approve the BEP-20 token and confirm.** Rezentix quotes the minimum received next to the BEP-20 approval.
 6. **Wait for the Solana confirmation and open Phantom.** The SPL balance shows after roughly 4 minutes, with the hash on screen.
 
-<img src="https://github.com/robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana/raw/main/bsc-to-solana-bridge-tx-preview.jpg" width="640" alt="BSC to Solana bridge screen with destination network, address field and gas top-up option">
+<img src="https://github.com/bsc-to-solana-bridge/binance-smart-chain-to-solana-bridge/raw/main/bsc-to-solana-bridge-tx-preview.jpg" width="640" alt="BSC to Solana bridge screen with destination network, address field and gas top-up option">
 
 ## Which address receives funds on a BNB Chain to Solana bridge?
 
